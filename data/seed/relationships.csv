@@ -1,0 +1,11 @@
+from_chemical,relation,to_chemical,evidence,source_name,source_url,checked
+Methanol,feedstock for,Acetic acid,"Acetic acid is made from methanol and carbon monoxide (carbonylation)",Methanol Institute,https://methanol.org/what-chemicals-derivatives,page read
+Methanol,feedstock for,Formaldehyde,"Largest methanol derivative, about 23% of global methanol demand",Methanol Institute,https://methanol.org/what-chemicals-derivatives,page read
+Methanol,feedstock for,Methyl tert-butyl ether,"MTBE is a petrol additive made from methanol",Methanol Institute,https://methanol.org/what-chemicals-derivatives,page read
+Methanol,feedstock for,Methyl methacrylate,"Monomer for acrylic glass",Methanol Institute,https://methanol.org/what-chemicals-derivatives,page read
+Acetic acid,feedstock for,Vinyl acetate,"Main use of acetic acid is vinyl acetate monomer",Brenntag (distributor),https://www.brenntag.com/en-us/products/acetic-acid/,page read
+Acetic acid,feedstock for,Acetic anhydride,"Listed as a raw-material use",Brenntag (distributor),https://www.brenntag.com/en-us/products/acetic-acid/,page read
+Acetic acid,feedstock for,Chloroacetic acid,"Listed as a raw-material use",Brenntag (distributor),https://www.brenntag.com/en-us/products/acetic-acid/,page read
+Acetic acid,feedstock for,Ethyl acetate,"Acetate esters are a listed raw-material use",Brenntag (distributor),https://www.brenntag.com/en-us/products/acetic-acid/,page read
+Acetic acid,feedstock for,Butyl acetate,"Acetate esters are a listed raw-material use",Brenntag (distributor),https://www.brenntag.com/en-us/products/acetic-acid/,page read
+Acetic acid,reaction promoter in,Terephthalic acid,"Used as a reaction promoter in terephthalic acid production",Brenntag (distributor),https://www.brenntag.com/en-us/products/acetic-acid/,page read

@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.streamlit/secrets.toml
+.env
+.env.*
+!.env.example
+.chemintel/
+data/*.db
+data/raw/
+data/processed/
+data/practice/
+data/mock/
+data/users.json
+chemintel_render/

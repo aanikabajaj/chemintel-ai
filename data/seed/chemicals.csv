@@ -1,0 +1,5 @@
+id,canonical_name,cas_number,aliases,hs_codes,hs_revision,hs_status,scope_notes
+caustic_soda,Sodium hydroxide,1310-73-2,Caustic soda;Lye,281511;281512,HS 2022,to verify,Keep solid (281511) and aqueous solution (281512) separate
+soda_ash,Sodium carbonate,497-19-8,Soda ash;Disodium carbonate,283620,HS 2022,to verify,Confirm light or dense grade
+acetic_acid,Acetic acid,64-19-7,Ethanoic acid,291521,HS 2022,to verify,Older WPI category also covers derivatives
+methanol,Methanol,67-56-1,Methyl alcohol,290511,HS 2022,to verify,Industrial grade only

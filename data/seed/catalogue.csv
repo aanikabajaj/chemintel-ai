@@ -1,0 +1,144 @@
+name,cas_number,category,identifier_status
+Sulfuric acid,7664-93-9,Inorganic acids,matches PubChem
+Hydrochloric acid,7647-01-0,Inorganic acids,matches PubChem
+Nitric acid,7697-37-2,Inorganic acids,matches PubChem
+Phosphoric acid,7664-38-2,Inorganic acids,matches PubChem
+Hydrofluoric acid,7664-39-3,Inorganic acids,matches PubChem
+Boric acid,10043-35-3,Inorganic acids,matches PubChem
+Chromium trioxide,1333-82-0,Inorganic acids,matches PubChem
+Sodium hydroxide,1310-73-2,Alkalis and bases,matches PubChem
+Potassium hydroxide,1310-58-3,Alkalis and bases,matches PubChem
+Calcium hydroxide,1305-62-0,Alkalis and bases,matches PubChem
+Calcium oxide,1305-78-8,Alkalis and bases,matches PubChem
+Magnesium oxide,1309-48-4,Alkalis and bases,matches PubChem
+Magnesium hydroxide,1309-42-8,Alkalis and bases,matches PubChem
+Ammonia,7664-41-7,Alkalis and bases,matches PubChem
+Sodium carbonate,497-19-8,Sodium salts,matches PubChem
+Sodium bicarbonate,144-55-8,Sodium salts,matches PubChem
+Sodium chloride,7647-14-5,Sodium salts,matches PubChem
+Sodium sulfate,7757-82-6,Sodium salts,matches PubChem
+Sodium sulfide,1313-82-2,Sodium salts,matches PubChem
+Sodium nitrate,7631-99-4,Sodium salts,matches PubChem
+Sodium nitrite,7632-00-0,Sodium salts,matches PubChem
+Sodium hypochlorite,7681-52-9,Sodium salts,matches PubChem
+Sodium chlorate,7775-09-9,Sodium salts,matches PubChem
+Sodium thiosulfate,7772-98-7,Sodium salts,matches PubChem
+Sodium metabisulfite,7681-57-4,Sodium salts,matches PubChem
+Sodium silicate,1344-09-8,Sodium salts,matches PubChem
+Sodium tripolyphosphate,7758-29-4,Sodium salts,matches PubChem
+Sodium cyanide,143-33-9,Sodium salts,matches PubChem
+Sodium dichromate,10588-01-9,Sodium salts,matches PubChem
+Borax decahydrate,1303-96-4,Sodium salts,matches PubChem
+Potassium chloride,7447-40-7,Other inorganic salts,matches PubChem
+Potassium carbonate,584-08-7,Other inorganic salts,matches PubChem
+Potassium nitrate,7757-79-1,Other inorganic salts,matches PubChem
+Potassium sulfate,7778-80-5,Other inorganic salts,matches PubChem
+Potassium permanganate,7722-64-7,Other inorganic salts,matches PubChem
+Calcium chloride,10043-52-4,Other inorganic salts,matches PubChem
+Calcium carbonate,471-34-1,Other inorganic salts,matches PubChem
+Calcium carbide,75-20-7,Other inorganic salts,not found in PubChem by CAS or name; confirm elsewhere
+Calcium hypochlorite,7778-54-3,Other inorganic salts,matches PubChem
+Barium carbonate,513-77-9,Other inorganic salts,matches PubChem
+Barium sulfate,7727-43-7,Other inorganic salts,matches PubChem
+Magnesium sulfate,7487-88-9,Other inorganic salts,matches PubChem
+Magnesium chloride,7786-30-3,Other inorganic salts,matches PubChem
+Aluminium sulfate,10043-01-3,Other inorganic salts,matches PubChem
+Aluminium chloride,7446-70-0,Other inorganic salts,matches PubChem
+Aluminium oxide,1344-28-1,Other inorganic salts,matches PubChem
+Aluminium hydroxide,21645-51-2,Other inorganic salts,matches PubChem
+Ferric chloride,7705-08-0,Other inorganic salts,matches PubChem
+Ferrous sulfate,7720-78-7,Other inorganic salts,matches PubChem
+Copper(II) sulfate,7758-98-7,Other inorganic salts,matches PubChem
+Zinc sulfate,7733-02-0,Other inorganic salts,matches PubChem
+Zinc chloride,7646-85-7,Other inorganic salts,matches PubChem
+Zinc oxide,1314-13-2,"Oxides, pigments and elements",matches PubChem
+Titanium dioxide,13463-67-7,"Oxides, pigments and elements",matches PubChem
+Silicon dioxide,7631-86-9,"Oxides, pigments and elements",matches PubChem
+Iron(III) oxide,1309-37-1,"Oxides, pigments and elements",matches PubChem
+Chromium(III) oxide,1308-38-9,"Oxides, pigments and elements",matches PubChem
+Manganese dioxide,1313-13-9,"Oxides, pigments and elements",matches PubChem
+Carbon black,1333-86-4,"Oxides, pigments and elements",matches PubChem
+Sulfur,7704-34-9,"Oxides, pigments and elements",matches PubChem
+Chlorine,7782-50-5,"Oxides, pigments and elements",matches PubChem
+Bromine,7726-95-6,"Oxides, pigments and elements",matches PubChem
+Iodine,7553-56-2,"Oxides, pigments and elements",matches PubChem
+Phosphorus,7723-14-0,"Oxides, pigments and elements",matches PubChem
+Hydrogen peroxide,7722-84-1,Peroxides and gases,matches PubChem
+Hydrogen,1333-74-0,Peroxides and gases,matches PubChem
+Oxygen,7782-44-7,Peroxides and gases,matches PubChem
+Nitrogen,7727-37-9,Peroxides and gases,matches PubChem
+Carbon dioxide,124-38-9,Peroxides and gases,matches PubChem
+Urea,57-13-6,Fertiliser chemicals,matches PubChem
+Ammonium nitrate,6484-52-2,Fertiliser chemicals,matches PubChem
+Ammonium sulfate,7783-20-2,Fertiliser chemicals,matches PubChem
+Ammonium chloride,12125-02-9,Fertiliser chemicals,matches PubChem
+Diammonium phosphate,7783-28-0,Fertiliser chemicals,matches PubChem
+Monoammonium phosphate,7722-76-1,Fertiliser chemicals,matches PubChem
+Methanol,67-56-1,Alcohols and glycols,matches PubChem
+Ethanol,64-17-5,Alcohols and glycols,matches PubChem
+1-Propanol,71-23-8,Alcohols and glycols,matches PubChem
+Isopropyl alcohol,67-63-0,Alcohols and glycols,matches PubChem
+1-Butanol,71-36-3,Alcohols and glycols,matches PubChem
+Isobutanol,78-83-1,Alcohols and glycols,matches PubChem
+2-Ethylhexanol,104-76-7,Alcohols and glycols,matches PubChem
+Ethylene glycol,107-21-1,Alcohols and glycols,matches PubChem
+Diethylene glycol,111-46-6,Alcohols and glycols,matches PubChem
+Propylene glycol,57-55-6,Alcohols and glycols,matches PubChem
+Glycerol,56-81-5,Alcohols and glycols,matches PubChem
+Pentaerythritol,115-77-5,Alcohols and glycols,matches PubChem
+Acetone,67-64-1,"Ketones, aldehydes and ethers",matches PubChem
+Methyl ethyl ketone,78-93-3,"Ketones, aldehydes and ethers",matches PubChem
+Methyl isobutyl ketone,108-10-1,"Ketones, aldehydes and ethers",matches PubChem
+Cyclohexanone,108-94-1,"Ketones, aldehydes and ethers",matches PubChem
+Formaldehyde,50-00-0,"Ketones, aldehydes and ethers",matches PubChem
+Acetaldehyde,75-07-0,"Ketones, aldehydes and ethers",matches PubChem
+Diethyl ether,60-29-7,"Ketones, aldehydes and ethers",matches PubChem
+Methyl tert-butyl ether,1634-04-4,"Ketones, aldehydes and ethers",matches PubChem
+Tetrahydrofuran,109-99-9,"Ketones, aldehydes and ethers",matches PubChem
+Ethylene oxide,75-21-8,"Ketones, aldehydes and ethers",matches PubChem
+Propylene oxide,75-56-9,"Ketones, aldehydes and ethers",matches PubChem
+Acetic acid,64-19-7,Organic acids and esters,matches PubChem
+Formic acid,64-18-6,Organic acids and esters,matches PubChem
+Citric acid,77-92-9,Organic acids and esters,matches PubChem
+Oxalic acid,144-62-7,Organic acids and esters,matches PubChem
+Acrylic acid,79-10-7,Organic acids and esters,matches PubChem
+Adipic acid,124-04-9,Organic acids and esters,matches PubChem
+Terephthalic acid,100-21-0,Organic acids and esters,matches PubChem
+Stearic acid,57-11-4,Organic acids and esters,matches PubChem
+Acetic anhydride,108-24-7,Organic acids and esters,matches PubChem
+Maleic anhydride,108-31-6,Organic acids and esters,matches PubChem
+Phthalic anhydride,85-44-9,Organic acids and esters,matches PubChem
+Ethyl acetate,141-78-6,Organic acids and esters,matches PubChem
+Butyl acetate,123-86-4,Organic acids and esters,matches PubChem
+Vinyl acetate,108-05-4,Organic acids and esters,matches PubChem
+Methyl methacrylate,80-62-6,Organic acids and esters,matches PubChem
+Ethylene,74-85-1,Hydrocarbons,matches PubChem
+Propylene,115-07-1,Hydrocarbons,matches PubChem
+"1,3-Butadiene",106-99-0,Hydrocarbons,matches PubChem
+Benzene,71-43-2,Hydrocarbons,matches PubChem
+Toluene,108-88-3,Hydrocarbons,matches PubChem
+o-Xylene,95-47-6,Hydrocarbons,matches PubChem
+p-Xylene,106-42-3,Hydrocarbons,matches PubChem
+Mixed xylenes,1330-20-7,Hydrocarbons,not in PubChem: a mixture of xylene isomers; confirm elsewhere
+Styrene,100-42-5,Hydrocarbons,matches PubChem
+Cumene,98-82-8,Hydrocarbons,matches PubChem
+Cyclohexane,110-82-7,Hydrocarbons,matches PubChem
+n-Hexane,110-54-3,Hydrocarbons,matches PubChem
+Aniline,62-53-3,Nitrogen and chlorine organics,matches PubChem
+Phenol,108-95-2,Nitrogen and chlorine organics,matches PubChem
+Bisphenol A,80-05-7,Nitrogen and chlorine organics,matches PubChem
+Acrylonitrile,107-13-1,Nitrogen and chlorine organics,matches PubChem
+Caprolactam,105-60-2,Nitrogen and chlorine organics,matches PubChem
+Monoethanolamine,141-43-5,Nitrogen and chlorine organics,matches PubChem
+Diethanolamine,111-42-2,Nitrogen and chlorine organics,matches PubChem
+Triethanolamine,102-71-6,Nitrogen and chlorine organics,matches PubChem
+Dimethylformamide,68-12-2,Nitrogen and chlorine organics,matches PubChem
+Acetonitrile,75-05-8,Nitrogen and chlorine organics,matches PubChem
+Melamine,108-78-1,Nitrogen and chlorine organics,matches PubChem
+Toluene diisocyanate,26471-62-5,Nitrogen and chlorine organics,not in PubChem: a mixture of TDI isomers; confirm elsewhere
+Vinyl chloride,75-01-4,Nitrogen and chlorine organics,matches PubChem
+Dichloromethane,75-09-2,Nitrogen and chlorine organics,matches PubChem
+Chloroform,67-66-3,Nitrogen and chlorine organics,matches PubChem
+"1,2-Dichloroethane",107-06-2,Nitrogen and chlorine organics,matches PubChem
+Epichlorohydrin,106-89-8,Nitrogen and chlorine organics,matches PubChem
+Chloroacetic acid,79-11-8,Nitrogen and chlorine organics,matches PubChem
