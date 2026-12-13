@@ -180,10 +180,10 @@ with agent_tab:
     message_text = st.text_area("Paste an email or chat message", mock.MESSAGE if MOCK else "",
                                 height=120)
     rule_button, ai_button = st.columns(2)
-    if rule_button.button("Read with rules", use_container_width=True):
+    if rule_button.button("Read with rules", width="stretch"):
         st.session_state["extracted"] = agent.extract(message_text, TODAY)
         st.session_state["read_number"] = st.session_state.get("read_number", 0) + 1
-    if ai_button.button("Extract with local LLM", use_container_width=True):
+    if ai_button.button("Extract with local LLM", width="stretch"):
         try:
             st.session_state["extracted"] = agent.extract_with_local_model(message_text)
             st.session_state["read_number"] = st.session_state.get("read_number", 0) + 1
@@ -538,7 +538,7 @@ with market_tab:
     with st.expander("Source register and data-use status"):
         with open(ROOT / "data/seed/sources.csv", newline="", encoding="utf-8") as handle:
             sources = list(csv.DictReader(handle))
-        st.dataframe(sources, hide_index=True, use_container_width=True)
+        st.dataframe(sources, hide_index=True, width="stretch")
     if not indicators:
         st.write("None imported yet.")
     else:

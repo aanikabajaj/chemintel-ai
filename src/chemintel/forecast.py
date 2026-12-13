@@ -221,14 +221,28 @@ def backtest(values, exogenous=None):
     results = []
     for h in HORIZONS:
         select = range(FIRST_WINDOW + h - 1, split)
-        scores = {n: _mae(_errors(series, skipped, m, h, select)) for n, m in models.items()}
+        predictions = {}
+
+        def pairs(name, model, targets):
+            found = []
+            for target in targets:
+                if target in skipped:
+                    continue
+                key = (name, target)
+                if key not in predictions:
+                    history = series[:target - h + 1]
+                    predictions[key] = (series[target], model(history, h))
+                found.append(predictions[key])
+            return found
+
+        scores = {n: _mae(pairs(n, m, select)) for n, m in models.items()}
         model = min(candidates, key=scores.get)
         baseline = min(NAIVE, key=lambda name: scores[name])
         # 80% range from relative errors in the selection period
-        ratios = sorted(a / f for a, f in _errors(series, skipped, models[model], h, select))
+        ratios = sorted(a / f for a, f in pairs(model, models[model], select))
         low, high = _quantile(ratios, 0.10), _quantile(ratios, 0.90)
-        test = _errors(series, skipped, models[model], h, range(split, len(series)))
-        baseline_test = _errors(series, skipped, NAIVE[baseline], h, range(split, len(series)))
+        test = pairs(model, models[model], range(split, len(series)))
+        baseline_test = pairs(baseline, NAIVE[baseline], range(split, len(series)))
         point = models[model](series, h)
         results.append(Horizon(
             h, model, baseline, _mae(test), _mae(baseline_test),

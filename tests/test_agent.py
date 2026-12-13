@@ -142,7 +142,7 @@ class MockAppTest(unittest.TestCase):
                     return next(i for i in app.text_input if i.label == label)
 
                 app.sidebar.text_input[0].input("Reviewer").run()
-                click("Read message")
+                click("Read with rules")
                 field("Quote reference").input("A1")
                 click("Save as quote")
                 db = store.connect(Path(folder) / "m.db")
