@@ -10,7 +10,7 @@
 | Forecast backtest report | `docs/forecast_report.md` |
 | Interview notes | `docs/interviews.md` |
 | Testing sheet and outreach drafts | `docs/user_testing.md`, `docs/outreach_drafts.md` |
-| Tests | Existing suite: `.venv\Scripts\python -m unittest discover tests` (80 passed on the earlier baseline; rerun after the current ML/LLM changes) |
+| Tests | `.venv\Scripts\python -m unittest discover tests` (83 passed on 14 December 2026, with scikit-learn installed) |
 
 Before submitting
 - Do not include `data/raw/` (UN Comtrade's license restricts sharing downloaded data), `data/users.json`, or `.venv/`.
